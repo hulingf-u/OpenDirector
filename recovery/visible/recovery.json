@@ -1,0 +1,98 @@
+{
+  "head": "b5751cde2c5b9deb60b2e1c3b1ea4c891ee552de",
+  "interruptions": [
+    {
+      "commandId": "fd5c6378-96e4-4d1d-97b8-0bcc5465512d",
+      "kind": "lost POST response"
+    },
+    {
+      "commandId": "fd5c6378-96e4-4d1d-97b8-0bcc5465512d",
+      "kind": "receipt read temporarily failed"
+    },
+    {
+      "commandId": "80b75a77-c9aa-4426-a94a-068d26fba80d",
+      "kind": "lost POST response"
+    },
+    {
+      "commandId": "80b75a77-c9aa-4426-a94a-068d26fba80d",
+      "kind": "receipt read temporarily failed"
+    },
+    {
+      "commandId": "80b75a77-c9aa-4426-a94a-068d26fba80d",
+      "kind": "transport interruption blocked retry"
+    },
+    {
+      "commandId": "80b75a77-c9aa-4426-a94a-068d26fba80d",
+      "kind": "receipt read temporarily failed"
+    }
+  ],
+  "uploads": [
+    {
+      "status": 200,
+      "handle": "db9bd1f8-f13c-40a7-9015-eebfaf1f34df"
+    },
+    {
+      "status": 200,
+      "handle": "0300973e-aa1a-4d98-8221-710c9c937663"
+    }
+  ],
+  "registrations": [
+    {
+      "number": 1,
+      "commandId": "fd5c6378-96e4-4d1d-97b8-0bcc5465512d",
+      "uploadHandle": "db9bd1f8-f13c-40a7-9015-eebfaf1f34df",
+      "httpStatus": 200,
+      "status": "rejected",
+      "issueCodes": [
+        "invalid_input"
+      ]
+    },
+    {
+      "number": 2,
+      "commandId": "80b75a77-c9aa-4426-a94a-068d26fba80d",
+      "uploadHandle": "0300973e-aa1a-4d98-8221-710c9c937663",
+      "httpStatus": 200,
+      "status": "applied",
+      "issueCodes": []
+    }
+  ],
+  "reads": [
+    {
+      "commandId": "fd5c6378-96e4-4d1d-97b8-0bcc5465512d",
+      "httpStatus": 200,
+      "status": "rejected"
+    },
+    {
+      "commandId": "80b75a77-c9aa-4426-a94a-068d26fba80d",
+      "httpStatus": 200,
+      "status": "applied"
+    }
+  ],
+  "steps": [
+    {
+      "label": "First registration was rejected, and both responses were lost",
+      "seconds": 4.581
+    },
+    {
+      "label": "The rejected receipt was recovered after the first takeover",
+      "seconds": 7.728
+    },
+    {
+      "label": "The new registration committed, but its reply and first receipt read were lost",
+      "seconds": 10.521
+    },
+    {
+      "label": "The second takeover restored the committed receipt and saved both nodes",
+      "seconds": 14.472
+    },
+    {
+      "label": "A separate browser session reopened the same nodes",
+      "seconds": 17.612
+    }
+  ],
+  "reopened": {
+    "imageId": "ce5874fb-9c2a-42ce-8656-301844c49df1",
+    "videoId": "11304a28-53ad-4896-8d10-7cc64a2f832b",
+    "assetId": "a680bd18-5503-513f-aa40-a2e4c3c795d7"
+  }
+}

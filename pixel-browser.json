@@ -1,0 +1,25 @@
+{
+  "head": "b5751cde2c5b9deb60b2e1c3b1ea4c891ee552de",
+  "verified": [
+    {
+      "width": 6240,
+      "height": 4160,
+      "puts": [
+        413
+      ],
+      "assets": 0,
+      "savedId": "cc6ecd00-6d62-488a-8ac0-51dbb309d447",
+      "reopenedId": "cc6ecd00-6d62-488a-8ac0-51dbb309d447"
+    },
+    {
+      "width": 5000,
+      "height": 5000,
+      "puts": [
+        200
+      ],
+      "assets": 1,
+      "savedId": "412b9c8b-d602-419f-b99f-47ef7e479ebc",
+      "reopenedId": "412b9c8b-d602-419f-b99f-47ef7e479ebc"
+    }
+  ]
+}
