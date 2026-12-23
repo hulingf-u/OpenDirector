@@ -1,0 +1,71 @@
+{
+  "commit": "8cfefa085e3341d3956f82644c8be9ad1e1a6a81",
+  "cases": [
+    {
+      "dimensions": [
+        6240,
+        4160
+      ],
+      "statuses": [
+        413
+      ],
+      "kind": "Video",
+      "reopenedId": "c480c136-a8fc-4712-902b-aa3bb74992dc"
+    },
+    {
+      "dimensions": [
+        6240,
+        4160
+      ],
+      "statuses": [
+        413
+      ],
+      "kind": "Image",
+      "reopenedId": "67064af0-3fc5-431d-82ae-961134355e7c"
+    },
+    {
+      "dimensions": [
+        6240,
+        4160
+      ],
+      "statuses": [
+        413
+      ],
+      "kind": "Text",
+      "reopenedId": "89097f5a-cf6d-4743-82bb-11ff3ae0f90c"
+    },
+    {
+      "dimensions": [
+        5000,
+        5000
+      ],
+      "statuses": [
+        200
+      ],
+      "kind": "Video",
+      "reopenedId": "4fedf18c-35f5-49b5-a709-b12ead45fbf6"
+    },
+    {
+      "dimensions": [
+        5000,
+        5000
+      ],
+      "statuses": [
+        200
+      ],
+      "kind": "Image",
+      "reopenedId": "0024a375-a48e-456e-8813-d57c808eee50"
+    },
+    {
+      "dimensions": [
+        5000,
+        5000
+      ],
+      "statuses": [
+        200
+      ],
+      "kind": "Text",
+      "reopenedId": "712f947d-eecb-499f-8d57-4f838224272a"
+    }
+  ]
+}

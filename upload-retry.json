@@ -1,0 +1,13 @@
+{
+  "commit": "8cfefa085e3341d3956f82644c8be9ad1e1a6a81",
+  "simulated": "incomplete JSON body after a real successful staging response",
+  "attempts": [
+    "7057e36a-ad4f-4c19-ad48-50a75b6a383d",
+    "7057e36a-ad4f-4c19-ad48-50a75b6a383d"
+  ],
+  "firstAssets": 0,
+  "firstNodes": 0,
+  "finalId": "60fe320f-fce0-4a38-8e96-f2e5a27a52b4",
+  "assetId": "71a05d32-bfbd-5520-a6b8-b43a58a12797",
+  "result": "one asset and one node after reload"
+}
